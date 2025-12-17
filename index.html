@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WatchZone — Dark Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="loader">
+      <svg viewBox="0 0 100 100" class="ring">
+        <circle cx="50" cy="50" r="40" />
+      </svg>
+ <div class="loader-text">⌚ WatchZone</div>
+ <img src="watch.png" alt="WatchZone Logo" class="loader-logo">
+    </div>
+  </div>
+
+
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#">Watch<span>Zone</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="menu-btn" class="menu-btn" aria-label="Open menu">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO with VIDEO BACKGROUND + PARALLAX LAYERS -->
+  <section id="home" class="hero">
+    <video id="heroVideo" class="hero-video" autoplay muted loop playsinline>
+      <!-- Put your video file at videos/hero.mp4 -->
+      <source src="wrist.mp4" type="video/mp4" />
+      <!-- Fallback image -->
+    </video>
+
+    <!-- dark overlay + subtle parallax circles -->
+    <div class="hero-overlay"></div>
+    <div class="parallax-layer layer-1"></div>
+    <div class="parallax-layer layer-2"></div>
+
+    <div class="hero-content" data-parallax>
+      <h1 class="headline">Premium <span>Watches</span> — Crafted to Last</h1>
+      <p class="subhead">A curated portfolio showcasing timeless designs with a modern edge.</p>
+      <a href="#collection" class="cta">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- COLLECTION (cards have 3D tilt and slide-in animation) -->
+  <section id="collection" class="section collection">
+    <div class="container">
+      <h2 class="section-title">Our Collection</h2>
+      <div class="grid watches">
+        <!-- Example watch card - copy & replace images/ text as needed -->
+        <article class="card slide-in" data-tilt>
+          <div class="card-media">
+            <img src="images.jfif" alt="Royal Gold Edition" />
+          </div>
+          <div class="card-body">
+            <h3>Royal Gold Edition</h3>
+            <p>24k gold plated bezel with sapphire glass and leather strap.</p>
+            <button class="btn view" data-img="images.jfif">Quick View</button>
+          </div>
+        </article>
+
+        <article class="card slide-in" data-tilt>
+          <div class="card-media">
+            <img src="watch black.jfif" alt="Black Titanium" />
+          </div>
+          <div class="card-body">
+            <h3>Black Titanium</h3>
+            <p>Matte finish, lightweight titanium case, water resistant.</p>
+            <button class="btn view" data-img="watch black.jfif">Quick View</button>
+          </div>
+        </article>
+
+        <article class="card slide-in" data-tilt>
+          <div class="card-media">
+            <img src="shadow.jfif" alt="Shadow Leather" />
+          </div>
+          <div class="card-body">
+            <h3>Shadow Leather</h3>
+            <p>Classic analog dial with premium stitched leather band.</p>
+            <button class="btn view" data-img="shadow.jfif">Quick View</button>
+          </div>
+        </article>
+
+        <article class="card slide-in" data-tilt>
+          <div class="card-media">
+            <img src="silver.jfif" alt="Silver Classic" />
+          </div>
+          <div class="card-body">
+            <h3>Silver Classic</h3>
+            <p>Timeless silver finish, engineered for longevity.</p>
+            <button class="btn view" data-img="silver.jfif">Quick View</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK VIEW MODAL -->
+  <div id="quickview" class="modal-quickview" aria-hidden="true">
+    <div class="qv-inner">
+      <button class="qv-close" aria-label="Close">✕</button>
+      <img id="qv-img" src="" alt="Quick view" />
+      <div class="qv-info">
+        <h3 id="qv-title">Title</h3>
+        <p id="qv-desc">Description</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">About the Collection</h2>
+      <p class="lead">We blend craftsmanship with modern engineering to produce watches that stand the test of time. Each model is handcrafted and tested.</p>
+    </div>
+    
+  </section>
+
+ 
+  <!-- CONTACT SECTION -->
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-box">
+      <form id="contactForm" class="contact-form">
+        
+        <div class="input-group">
+          <input type="text" id="name" required>
+          <label>Your Name</label>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email" required>
+          <label>Your Email</label>
+        </div>
+
+        <div class="input-group">
+          <textarea id="message" required></textarea>
+          <label>Your Message</label>
+        </div>
+
+        <button type="submit" class="btn-send">Send Message</button>
+      </form>
+
+      <!-- Popup -->
+      <div class="popup" id="popup">
+        <p>Message Sent Successfully!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> WatchZone — Crafted with ♥</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
